@@ -1,4 +1,4 @@
-import { clinic } from './data.js';
+import { clinic, reviewedOn } from './data.js';
 import { treatments } from './content/treatments.js';
 
 const address = {
@@ -12,6 +12,10 @@ export const doctorSchema = site => ({
   knowsAbout: ['Root canal treatment', 'Microendodontics', 'Cosmetic dentistry'],
   worksFor: { '@id': new URL('/#clinic', site).href },
   hasCredential: { '@type': 'EducationalOccupationalCredential', name: 'Bachelor of Dental Surgery (BDS)', credentialCategory: 'Degree' }
+});
+export const reviewSchema = site => ({
+  lastReviewed: reviewedOn,
+  reviewedBy: { '@type': 'Person', '@id': new URL('/#doctor', site).href, name: clinic.doctor, jobTitle: 'Dental Surgeon', url: new URL('/dr-rohan-bharti/', site).href }
 });
 export const clinicSchema = site => ({
   '@context': 'https://schema.org', '@type': 'Dentist', '@id': new URL('/#clinic', site).href,

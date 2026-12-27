@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile,readdir} from 'node:fs/promises';
 import config from '../astro.config.mjs';
-import {clinic} from '../src/data.js';
+import {clinic,reviewedOn} from '../src/data.js';
 const page=path=>readFile(`dist${path}index.html`,'utf8');
 const text=html=>html.replace(/<script[\s\S]*?<\/script>/g,'').replace(/<[^>]+>/g,'').replaceAll('&amp;','&').replaceAll('&#39;',"'").replaceAll('&quot;','"');
 const schemas=html=>[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
@@ -33,4 +33,12 @@ test('English and Hindi homepages reference each other',async()=>{
 });
 test('clinic details agree across the doctor page, Hindi page and llms.txt',async()=>{
  for(const body of [await page('/dr-rohan-bharti/'),await page('/hi/'),await readFile('dist/llms.txt','utf8')]){assert.ok(body.includes(clinic.phone));assert.ok(body.includes(clinic.postalCode));}
+});
+test('guides and treatment pages, and only those, name the approved reviewer',async()=>{
+ for(const path of sitemap){const html=await page(path);
+  if(!/^\/(blog|treatments)\/.+/.test(path)){assert.doesNotMatch(html,/Reviewed by|reviewedBy/,path);continue;}
+  assert.ok(text(html).includes(`Reviewed by ${clinic.doctor}, BDS, December 2026`),path);
+  const main=schemas(html)[0];const reviewed=main['@type']==='Article'?main.mainEntityOfPage:main;
+  assert.equal(reviewed.reviewedBy.name,clinic.doctor,path);assert.equal(reviewed.lastReviewed,reviewedOn,path);
+ }
 });

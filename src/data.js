@@ -1,4 +1,6 @@
 const postalCode = '811202';
+// Date Dr. Rohan Bharti approved the guides and treatment pages. Change it only after a new review.
+export const reviewedOn = '2026-12-27';
 export const clinic = {
   name: 'Shakuntala Dental Clinic', doctor: 'Dr. Rohan Bharti', phone: '+91 62010 49711',
   nameHindi: 'शकुंतला डेंटल क्लिनिक', doctorHindi: 'डॉ. रोहन भारती', postalCode,

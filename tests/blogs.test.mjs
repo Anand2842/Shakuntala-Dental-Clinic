@@ -25,7 +25,7 @@ test('published distinct guides resolve to static pages with metadata, artwork a
   assert.ok(!html.includes('Editorial draft') && !html.includes('Clinical review pending'),'No pending-review notices on approved articles');
   assert.equal(schema.creativeWorkStatus,'Published');
   assert.equal(schema['@type'],'Article');assert.equal(schema.headline,p.title);
-  assert.ok(!schema.reviewedBy && !schema.author,'No invented clinician review or byline');
+  assert.ok(!schema.author,'No invented byline');
   for(const [,src] of html.matchAll(/\bsrc="(\/[^\"]+)"/g))await access('dist'+src);
   for(const [,href] of html.matchAll(/href="(\/[^"#]*)(?:#[^"]*)?"/g)){
    const path=href.endsWith('/')?`${href}index.html`:href;

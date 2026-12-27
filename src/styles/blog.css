@@ -8,3 +8,4 @@
 .blog-footer>.container.footer-bottom{display:flex;gap:15px;padding:20px 0;font-size:12px}.blog-footer .footer-credit a{display:inline;padding:0}
 .short-answer{background:#edf5fc;border:1px solid #c7d8e9;border-radius:12px;padding:24px 28px;margin-bottom:34px}.article-body .short-answer h2{font-size:23px;line-height:1.3;letter-spacing:-.02em;margin:0 0 12px}.article-body .short-answer p{margin:0}.article-body .short-answer p+p{margin-top:12px}.article-sidebar .button+.text-link,.article-sidebar .text-link+.button{margin-top:16px}
 .blog-page .eyebrow{color:#566a84}
+.reviewed-by{font-size:14px;line-height:1.6;color:var(--muted);margin:8px 0 0}.article-body .reviewed-by{font-size:14px;line-height:1.6;margin:0 0 20px}.reviewed-by a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}

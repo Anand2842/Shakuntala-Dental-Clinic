@@ -1,6 +1,8 @@
 ---
 import BlogLayout from '../../layouts/BlogLayout.astro';
 import Icon from '../../components/Icon.astro';
+import ReviewedBy from '../../components/ReviewedBy.astro';
+import {reviewSchema} from '../../schema.js';
 import {clinic} from '../../data.js';
 import {treatments} from '../../content/treatments.js';
 import posts from '../../content/blogs.json';
@@ -12,7 +14,7 @@ const title=t.pageTitle;
 const description=`${t.short} Discuss ${t.title.toLowerCase()} with Dr. Rohan Bharti, BDS, at Shakuntala Dental Clinic in Mogal Bazar, Munger.`;
 const whatsapp=`https://wa.me/916201049711?text=${encodeURIComponent(`Hello Shakuntala Dental Clinic, I would like to request a consultation about ${t.title.toLowerCase()} with Dr. Rohan Bharti. Please confirm availability.`)}`;
 const faqs=[{q:t.question,a:t.answer,qHindi:t.questionHindi,aHindi:t.answerHindi},...t.faqs];
-const schema={'@context':'https://schema.org','@type':'WebPage',name:title,description,url:new URL(Astro.url.pathname,Astro.site).href,inLanguage:['en-IN','hi-IN'],publisher:{'@id':new URL('/#clinic',Astro.site).href},about:{'@type':'Service',name:title,serviceType:t.title,alternateName:t.hindi,provider:{'@id':new URL('/#clinic',Astro.site).href},areaServed:{'@type':'City',name:'Munger'}}};
+const schema={'@context':'https://schema.org','@type':'WebPage',name:title,description,url:new URL(Astro.url.pathname,Astro.site).href,inLanguage:['en-IN','hi-IN'],...reviewSchema(Astro.site),publisher:{'@id':new URL('/#clinic',Astro.site).href},about:{'@type':'Service',name:title,serviceType:t.title,alternateName:t.hindi,provider:{'@id':new URL('/#clinic',Astro.site).href},areaServed:{'@type':'City',name:'Munger'}}};
 ---
 <BlogLayout title={title} description={description} image={image} schema={schema} breadcrumbs={[['Clinic','/'],['Treatments','/treatments/'],[t.title]]} faqs={faqs.map(f=>[f.q,f.a])}>
 <section class="container treatment-page-hero">
@@ -21,6 +23,7 @@ const schema={'@context':'https://schema.org','@type':'WebPage',name:title,descr
 </section>
 <div class="container article-layout">
  <article class="article-body">
+  <ReviewedBy hindi/>
   <section class="short-answer"><h2>What is {t.what}?</h2><p>{t.summary}</p><p lang="hi">{t.summaryHindi}</p></section>
   <section><h2>{t.heading}</h2><p lang="hi">{t.headingHindi}</p><p>{t.text}</p><p lang="hi">{t.textHindi}</p></section>
   <section class="article-questions"><h2>Common questions · <span lang="hi">आम सवाल</span></h2>{faqs.map(f=><><h3>{f.q}</h3><p>{f.a}</p><h4 lang="hi">{f.qHindi}</h4><p lang="hi">{f.aHindi}</p></>)}</section>

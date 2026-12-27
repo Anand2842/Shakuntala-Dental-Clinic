@@ -1,0 +1,6 @@
+---
+import {clinic,reviewedOn} from '../data.js';
+const {hindi=false}=Astro.props;
+const month=locale=>new Date(reviewedOn).toLocaleDateString(locale,{month:'long',year:'numeric',timeZone:'UTC'});
+---
+<p class="reviewed-by">Reviewed by <a href="/dr-rohan-bharti/">{clinic.doctor}, BDS</a>, <time datetime={reviewedOn}>{month('en-IN')}</time>{hindi&&<><br/><span lang="hi">समीक्षा: {clinic.doctorHindi}, BDS, {month('hi-IN')}</span></>}</p>
