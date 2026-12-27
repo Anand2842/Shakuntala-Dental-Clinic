@@ -1,0 +1,24 @@
+---
+import BlogLayout from '../layouts/BlogLayout.astro';
+import Icon from '../components/Icon.astro';
+import { clinic } from '../data.js';
+import { treatments } from '../content/treatments.js';
+import { doctorSchema } from '../schema.js';
+const title='Dr. Rohan Bharti, BDS – Dentist in Munger';
+const description='Dr. Rohan Bharti, BDS, is a dental surgeon at Shakuntala Dental Clinic, Mogal Bazar, Munger. Open every day, 10:30 AM–7:00 PM. Call +91 62010 49711.';
+const schema={'@context':'https://schema.org','@type':'ProfilePage',name:title,url:new URL(Astro.url.pathname,Astro.site).href,inLanguage:['en-IN','hi-IN'],publisher:{'@id':new URL('/#clinic',Astro.site).href},mainEntity:doctorSchema(Astro.site)};
+---
+<BlogLayout title={title} description={description} image="/images/dr-rohan-bharti-portrait.webp" schema={schema} breadcrumbs={[['Clinic','/'],['Dr. Rohan Bharti']]}>
+<header class="article-header container"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Clinic</a><span>/</span><span>Dr. Rohan Bharti</span></nav></header>
+<div class="container article-layout">
+<article class="article-body">
+<h1>Dr. Rohan Bharti, dentist in Munger</h1>
+<section class="short-answer"><p>Dr. Rohan Bharti is a dental surgeon with a Bachelor of Dental Surgery (BDS) degree. Dr. Bharti practises at Shakuntala Dental Clinic, on D.N. Road in Mogal Bazar, Munger, Bihar. The clinic was established in August 2026 and is open every day from 10:30 AM to 7:00 PM.</p><p lang="hi">डॉ. रोहन भारती (BDS) मुंगेर के मोगल बाज़ार, डी.एन. रोड स्थित शकुंतला डेंटल क्लिनिक में डेंटल सर्जन हैं। क्लिनिक रोज सुबह 10:30 से शाम 7:00 बजे तक खुला रहता है।</p></section>
+<section><h2>Qualification and training</h2><ul><li>Bachelor of Dental Surgery (BDS)</li><li>Additional training in microendodontics and cosmetic dentistry</li></ul></section>
+<section><h2>Your consultation</h2><p>Tell the dentist what is troubling you, when it began and which medicines you take. After the examination, ask what was found, which options you have, and what each would cost.</p></section>
+<section><h2>Treatments you can ask about</h2><ul>{treatments.map(t=><li><a href={`/treatments/${t.slug}/`}>{t.title}</a> · <span lang="hi">{t.hindiTitle ?? t.hindi}</span></li>)}</ul><p>Contact the clinic to confirm which services are available before you visit.</p></section>
+</article>
+<aside class="article-sidebar"><img src="/images/dr-rohan-bharti-portrait.webp" alt="Portrait of Dr. Rohan Bharti, dental surgeon in Munger" width="900" height="1125" fetchpriority="high"/><h2>Visit Dr. Rohan Bharti</h2><p>{clinic.address}<br/>Beside Utkarsh Small Finance Bank and Jan Aushadhi Kendra.</p><p>Monday–Sunday<br/>10:30 AM–7:00 PM</p><a class="button" href={clinic.whatsapp} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={19}/>Request a visit</a><a class="text-link" href="tel:+916201049711">Call {clinic.phone}</a><a class="text-link" href={clinic.maps} target="_blank" rel="noopener noreferrer">Directions and Google reviews ↗</a></aside>
+</div>
+</BlogLayout>
+<style>.article-sidebar>img{width:100%;height:auto;border-radius:10px;margin-bottom:20px}.article-body h1{font-size:clamp(36px,4.2vw,56px);line-height:1.1;letter-spacing:-.04em;margin-bottom:30px;color:var(--ink)}.article-body li{margin:8px 0}.article-body li a{text-decoration:underline;text-underline-offset:4px}</style>

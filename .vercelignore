@@ -1,0 +1,9 @@
+.openai/
+assets/
+audits/
+brand/
+marketing/
+output/
+reference/
+tmp/
+preview.html

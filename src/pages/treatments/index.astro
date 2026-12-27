@@ -1,0 +1,12 @@
+---
+import BlogLayout from '../../layouts/BlogLayout.astro';
+import { treatments } from '../../content/treatments.js';
+import posts from '../../content/blogs.json';
+const title='Dental treatments in Munger';
+const description='Root canal, fillings, cleaning, extraction, dentures, implants, braces and children’s dental care explained in English and Hindi. Shakuntala Dental Clinic, Munger.';
+const schema={'@context':'https://schema.org','@type':'CollectionPage',name:title,description,url:new URL(Astro.url.pathname,Astro.site).href,inLanguage:['en-IN','hi-IN'],publisher:{'@id':new URL('/#clinic',Astro.site).href}};
+---
+<BlogLayout title={title} description={description} schema={schema} breadcrumbs={[['Clinic','/'],['Treatments']]}>
+<header class="article-header container"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Clinic</a><span>/</span><span>Treatments</span></nav><h1>{title}</h1><p class="article-hindi" lang="hi">मुंगेर में दाँतों का इलाज</p><p class="article-summary">Read what each treatment involves before you visit Dr. Rohan Bharti, BDS, at Shakuntala Dental Clinic in Mogal Bazar. The right treatment depends on an examination, and the clinic will confirm which services are available.</p></header>
+<section class="container blog-category" aria-label="Treatments"><div class="blog-cards">{treatments.map(t=><a class="blog-card" href={`/treatments/${t.slug}/`}><img src={`/images/blog/${posts.find(p=>p.slug===t.guide).image}.webp`} alt="" width="1200" height="800" loading="lazy"/><div><h2>{t.title}</h2><p lang="hi">{t.hindiTitle ?? t.hindi}</p><p>{t.short}</p><span>Read about this treatment ↗</span></div></a>)}</div></section>
+</BlogLayout>

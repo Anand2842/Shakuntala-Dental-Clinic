@@ -35,11 +35,15 @@
       "url": "https://www.nhs.uk/nhs-services/dentists/what-happens-when-you-visit-the-dentist/"
     },
     "published": true,
-    "imageAlt": "Dentist discussing a first visit with an adult patient"
+    "imageAlt": "Dentist discussing a first visit with an adult patient",
+    "question": "What should I bring to my first dental visit?",
+    "answer": "Bring any previous X-rays or dental records, a list of your medicines, and details of allergies and medical conditions. Note your main concern and when it started. At the visit, ask what the dentist found, which options you have, what each costs and how many visits to expect.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "toothache-when-to-see-dentist",
-    "title": "Toothache: when to call a dentist and when to seek emergency care",
+    "title": "Toothache: when to see a dentist and when it is urgent",
     "hindi": "दाँत के दर्द में कब मदद लें",
     "category": "Pain & symptoms",
     "image": "toothache-when-to-see-dentist",
@@ -69,7 +73,11 @@
       "url": "https://www.nhs.uk/symptoms/toothache/"
     },
     "published": true,
-    "imageAlt": "Woman holding her cheek beside a clock to illustrate toothache"
+    "imageAlt": "Woman holding her cheek beside a clock to illustrate toothache",
+    "question": "When should I see a dentist for a toothache?",
+    "answer": "See a dentist if a toothache continues, hurts when you bite, or comes with fever, swelling or a bad taste. Swelling around the eye or neck, or trouble breathing, swallowing or speaking, needs immediate emergency medical care. Pain that fades is not proof that the problem has gone.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "dental-abscess-swelling",
@@ -103,11 +111,15 @@
       "url": "https://www.nhs.uk/conditions/dental-abscess/"
     },
     "published": true,
-    "imageAlt": "Tooth cross-section showing a pocket of infection near its root"
+    "imageAlt": "Tooth cross-section showing a pocket of infection near its root",
+    "question": "Is a dental abscess an emergency?",
+    "answer": "A dental abscess is a collection of pus caused by infection, and it needs urgent dental treatment. It does not reliably heal by itself. Go for emergency medical care at once if swelling affects your breathing, swallowing, speech or eye. Do not squeeze it or take leftover antibiotics.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "root-canal-treatment-munger",
-    "title": "Root canal treatment in Munger: understanding the steps",
+    "title": "Root canal treatment steps: what happens and what to ask",
     "hindi": "रूट कैनाल इलाज को समझें",
     "category": "Treatment decisions",
     "image": "root-canal-treatment-munger",
@@ -137,11 +149,16 @@
       "url": "https://www.aae.org/patients/root-canal-treatment/what-is-a-root-canal/"
     },
     "published": true,
-    "imageAlt": "Cutaway tooth with an endodontic file illustrating root canal treatment"
+    "imageAlt": "Cutaway tooth with an endodontic file illustrating root canal treatment",
+    "question": "What happens during root canal treatment?",
+    "answer": "The dentist opens the tooth, removes inflamed or infected pulp, cleans the canals, then fills and seals them. Local anaesthetic is commonly used. A filling or crown restores the tooth. The number of visits depends on the tooth and what the examination shows.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27",
+    "homeTitle": "Root canal treatment in Munger: understanding the steps"
   },
   {
     "slug": "dental-fillings-cavities",
-    "title": "Dental fillings for cavities: materials, appointments and cost questions",
+    "title": "Cavities and fillings: when a tooth needs repair",
     "hindi": "कैविटी और दाँत की फिलिंग",
     "category": "Treatment decisions",
     "image": "dental-fillings-cavities",
@@ -171,11 +188,15 @@
       "url": "https://www.nhs.uk/conditions/tooth-decay/"
     },
     "published": true,
-    "imageAlt": "Dental instrument placing a tooth-coloured filling in a cavity"
+    "imageAlt": "Dental instrument placing a tooth-coloured filling in a cavity",
+    "question": "When does a cavity need a filling?",
+    "answer": "A filling is usually considered when decay has made a hole in the tooth. Very early decay may be managed differently, and deep decay may need more than a filling. Some cavities cause no pain, so a dentist needs to check the depth before recommending treatment.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "dental-crowns-after-treatment",
-    "title": "Dental crowns and tooth caps: choosing a restoration after treatment",
+    "title": "Dental crowns (caps): when a tooth needs one",
     "hindi": "डेंटल क्राउन कब लगाया जाता है",
     "category": "Treatment decisions",
     "image": "dental-crowns-after-treatment",
@@ -205,11 +226,15 @@
       "url": "https://www.mouthhealthy.org/all-topics-a-z/crowns"
     },
     "published": true,
-    "imageAlt": "Ceramic crown positioned above a prepared tooth"
+    "imageAlt": "Ceramic crown positioned above a prepared tooth",
+    "question": "When does a tooth need a crown?",
+    "answer": "A crown, or cap, covers a weak, broken or heavily filled tooth to restore its shape and strength. It is often discussed after root canal treatment, but not every treated tooth needs one. The decision depends on how much healthy tooth remains.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "teeth-cleaning-scaling-munger",
-    "title": "Teeth cleaning and scaling in Munger: what to expect",
+    "title": "Scaling and teeth cleaning: what to expect at your visit",
     "hindi": "दाँतों की सफाई और स्केलिंग",
     "category": "Prevention",
     "image": "teeth-cleaning-scaling-munger",
@@ -239,7 +264,11 @@
       "url": "https://www.mouthhealthy.org/all-topics-a-z/scaling-and-root-planing"
     },
     "published": true,
-    "imageAlt": "Dental scaler removing deposits near the gumline"
+    "imageAlt": "Dental scaler removing deposits near the gumline",
+    "question": "What happens during teeth scaling?",
+    "answer": "The dentist checks your gums, then removes plaque and hardened tartar from the teeth. If gum disease has gone deeper, cleaning below the gumline may be needed. Scaling is not whitening, although removing deposits can make teeth look cleaner.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "bleeding-gums-dental-check",
@@ -273,7 +302,11 @@
       "url": "https://www.nhs.uk/conditions/gum-disease/"
     },
     "published": true,
-    "imageAlt": "Soft toothbrush beside an inflamed gum margin"
+    "imageAlt": "Soft toothbrush beside an inflamed gum margin",
+    "question": "Why are my gums bleeding?",
+    "answer": "Bleeding gums are often a sign of gum disease caused by plaque, although other factors can contribute. Do not stop brushing. Arrange a dental check if bleeding continues, or if you also notice swelling, bad breath, receding gums or loose teeth.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "sensitive-teeth-hot-cold",
@@ -307,11 +340,15 @@
       "url": "https://www.mouthhealthy.org/all-topics-a-z/sensitive-teeth"
     },
     "published": true,
-    "imageAlt": "Tooth between ice and a hot drink illustrating sensitivity"
+    "imageAlt": "Tooth between ice and a hot drink illustrating sensitivity",
+    "question": "Why do my teeth hurt with cold or hot food?",
+    "answer": "Sensitivity can come from exposed roots, worn enamel, decay, a crack, a worn filling or gum problems. Because the causes need different care, a new or repeated sensation should be checked, especially when it affects one tooth or lasts after the food is gone.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "teeth-whitening-questions",
-    "title": "Teeth whitening in Munger: suitability, sensitivity and questions to ask",
+    "title": "Is teeth whitening right for you? Suitability and sensitivity",
     "hindi": "दाँतों की सफेदी से पहले सवाल",
     "category": "Treatment decisions",
     "image": "teeth-whitening-questions",
@@ -341,11 +378,15 @@
       "url": "https://www.nhs.uk/conditions/teeth-whitening/"
     },
     "published": true,
-    "imageAlt": "Tooth shade guide beside a smile"
+    "imageAlt": "Tooth shade guide beside a smile",
+    "question": "Is teeth whitening suitable for everyone?",
+    "answer": "No. Whitening works on natural teeth, not on crowns or fillings, and it can cause temporary sensitivity or gum irritation. Decay and gum problems should be checked first. Results differ from person to person and do not last for ever.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "dental-implants-consultation",
-    "title": "Dental implants in Munger: assessment and missing-tooth options",
+    "title": "Dental implant or alternatives? Questions before you decide",
     "hindi": "डेंटल इम्प्लांट की जानकारी",
     "category": "Treatment decisions",
     "image": "dental-implants-consultation",
@@ -375,11 +416,15 @@
       "url": "https://www.mouthhealthy.org/all-topics-a-z/implants"
     },
     "published": true,
-    "imageAlt": "Separate crown, connector and implant screw above the jawbone"
+    "imageAlt": "Separate crown, connector and implant screw above the jawbone",
+    "question": "Is a dental implant the only way to replace a missing tooth?",
+    "answer": "No. A bridge or denture may also replace a missing tooth. An implant is placed in the jaw through surgery and needs healthy tissue and long-term care. Compare suitability, visits, maintenance and the complete cost of each option before deciding.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "dentures-missing-teeth",
-    "title": "Dentures in Munger: questions about fit, comfort and replacement teeth",
+    "title": "Living with dentures: fit, comfort and daily care",
     "hindi": "कृत्रिम दाँत और डेन्चर",
     "category": "Treatment decisions",
     "image": "dentures-missing-teeth",
@@ -409,11 +454,15 @@
       "url": "https://www.nhs.uk/tests-and-treatments/dentures/"
     },
     "published": true,
-    "imageAlt": "Removable partial denture on a tray beside a dental mirror"
+    "imageAlt": "Removable partial denture on a tray beside a dental mirror",
+    "question": "What should I do if my dentures hurt or feel loose?",
+    "answer": "Contact the dentist and take the denture with you. It may need an adjustment, repair or replacement. Do not file or bend it yourself. Clean dentures daily and ask when to remove them, because the advice depends on the type you wear.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "braces-irregular-teeth",
-    "title": "Braces and crooked teeth: planning an alignment consultation in Munger",
+    "title": "Thinking about braces? How an alignment check works",
     "hindi": "टेढ़े दाँत और ब्रेसेस",
     "category": "Treatment decisions",
     "image": "braces-irregular-teeth",
@@ -443,11 +492,15 @@
       "url": "https://www.nhs.uk/tests-and-treatments/braces/"
     },
     "published": true,
-    "imageAlt": "Close-up illustration of teeth with metal braces"
+    "imageAlt": "Close-up illustration of teeth with metal braces",
+    "question": "What happens at a braces consultation?",
+    "answer": "The dentist looks at the position of your teeth and how they meet when you bite. You may need records such as X-rays, or a referral to an orthodontist. Ask about visits, cleaning around the appliance, the full cost and what follows active treatment.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "child-first-dental-visit",
-    "title": "Children’s dental care in Munger: your child’s first dentist visit",
+    "title": "Your child’s first dentist visit: how to prepare",
     "hindi": "मुंगेर में बच्चों के दाँतों की देखभाल: पहली दंत जाँच की तैयारी",
     "category": "Family care",
     "image": "child-dental-visit",
@@ -482,7 +535,12 @@
       "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/"
     },
     "published": true,
-    "imageAlt": "Illustration of a parent and child watching a dentist demonstrate brushing on a dental model"
+    "imageAlt": "Illustration of a parent and child watching a dentist demonstrate brushing on a dental model",
+    "question": "When should a child first see a dentist?",
+    "answer": "Dental visits can begin when a child’s first teeth appear, rather than waiting for pain. The first visit is a chance to check the teeth, talk about brushing and help the child get used to the clinic. Mention your child’s age when booking.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27",
+    "homeTitle": "Children’s dental care in Munger: your child’s first dentist visit"
   },
   {
     "slug": "daily-brushing-routine",
@@ -516,7 +574,11 @@
       "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
     },
     "published": true,
-    "imageAlt": "Adult brushing at a bathroom mirror beside a timer"
+    "imageAlt": "Adult brushing at a bathroom mirror beside a timer",
+    "question": "How should I brush my teeth every day?",
+    "answer": "Brush twice a day for about two minutes with fluoride toothpaste, including just before bed. Clean every surface and the gumline gently. Spit out the extra toothpaste, but do not rinse straight away with water. Tell a dentist about bleeding or soreness.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "cleaning-between-teeth",
@@ -550,7 +612,11 @@
       "url": "https://www.mouthhealthy.org/all-topics-a-z/flossing"
     },
     "published": true,
-    "imageAlt": "Interdental brush cleaning between teeth beside dental floss"
+    "imageAlt": "Interdental brush cleaning between teeth beside dental floss",
+    "question": "Do I need to clean between my teeth?",
+    "answer": "Yes. A toothbrush cannot fully clean the spaces between neighbouring teeth, where plaque and food collect. Floss is one option, and small interdental brushes suit some gaps. Ask a dentist to show you which tool fits and how to use it gently.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "persistent-bad-breath",
@@ -584,7 +650,11 @@
       "url": "https://www.nhs.uk/symptoms/bad-breath/"
     },
     "published": true,
-    "imageAlt": "Adult checking their breath beside a tongue cleaner and water"
+    "imageAlt": "Adult checking their breath beside a tongue cleaner and water",
+    "question": "What should I do about bad breath that does not go away?",
+    "answer": "Clean your teeth, tongue and the spaces between teeth every day, and clean dentures too. If bad breath continues, or your gums are sore or bleeding, have a dental check. Mints and mouth rinses can hide a smell without treating its cause.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "tobacco-paan-oral-health",
@@ -618,7 +688,11 @@
       "url": "https://www.nhs.uk/conditions/mouth-cancer/causes/"
     },
     "published": true,
-    "imageAlt": "Tobacco and paan with a stop symbol beside dental-care tools"
+    "imageAlt": "Tobacco and paan with a stop symbol beside dental-care tools",
+    "question": "Can paan or supari harm my mouth even without tobacco?",
+    "answer": "Yes. Areca nut (supari) is linked to mouth-cancer risk even when it is used without tobacco, and tobacco raises the risk further. Have any ulcer, patch, lump or other mouth change that does not go away checked by a dentist or doctor.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "wisdom-tooth-pain-assessment",
@@ -652,7 +726,11 @@
       "url": "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/"
     },
     "published": true,
-    "imageAlt": "Tilted wisdom tooth beside an upright molar"
+    "imageAlt": "Tilted wisdom tooth beside an upright molar",
+    "question": "Does a painful wisdom tooth have to be removed?",
+    "answer": "Not always. The pain may come from the gum, another tooth or the wisdom tooth itself. A dentist examines the area and may use an X-ray to see its position. Removal is discussed when the tooth causes problems; otherwise it may be monitored.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "dental-treatment-cost-questions-munger",
@@ -690,11 +768,15 @@
       "url": "https://www.google.com/maps/place/SHAKUNTALA+DENTAL+CLINIC+(+DR.ROHAN+BHARTI)/data=!4m2!3m1!1s0x0:0x9c55a0ab41964c07"
     },
     "published": true,
-    "imageAlt": "Hands reviewing a dental estimate beside a calculator"
+    "imageAlt": "Hands reviewing a dental estimate beside a calculator",
+    "question": "How much does dental treatment cost in Munger?",
+    "answer": "The cost depends on the tooth, the treatment, the material and the number of visits, so a reliable figure needs an examination. Ask for a written estimate that lists consultation, X-rays, laboratory work, final restoration and follow-up. Call +91 62010 49711 to arrange a consultation.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "milk-teeth-cavities",
-    "title": "Cavities in milk teeth: what parents should ask about treatment",
+    "title": "Cavities in milk teeth: do they need treatment?",
     "hindi": "दूध के दाँत में कीड़ा: जाँच और इलाज के बारे में सवाल",
     "category": "Family care",
     "image": "milk-teeth-cavities",
@@ -728,7 +810,11 @@
       "url": "https://www.nhs.uk/conditions/tooth-decay/"
     },
     "published": true,
-    "imageAlt": "Cavity in a milk tooth beside a child-sized toothbrush and toy"
+    "imageAlt": "Cavity in a milk tooth beside a child-sized toothbrush and toy",
+    "question": "Do cavities in milk teeth need treatment?",
+    "answer": "They should always be checked. Treatment depends on how deep the decay is: early decay may be managed with fluoride, while a hole may need a filling and severe damage may need another procedure. Early decay can be painless, so do not wait for pain.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "child-toothache-when-to-call",
@@ -766,11 +852,15 @@
       "url": "https://www.nhs.uk/symptoms/toothache/"
     },
     "published": true,
-    "imageAlt": "Parent comforting a child with toothache at night"
+    "imageAlt": "Parent comforting a child with toothache at night",
+    "question": "When is a child’s toothache urgent?",
+    "answer": "Get emergency medical care if swelling affects breathing, swallowing or speaking, or spreads around the eye or neck. Call a dentist promptly for fever, cheek or jaw swelling, pain on biting or pain that continues. Do not give aspirin to children under 16.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "children-brushing-toothpaste",
-    "title": "Brushing children’s teeth: toothpaste amounts and parent help",
+    "title": "Children’s brushing: how much toothpaste to use",
     "hindi": "बच्चों के दाँत कैसे साफ करें: टूथपेस्ट और माता-पिता की मदद",
     "category": "Family care",
     "image": "children-brushing-toothpaste",
@@ -804,7 +894,11 @@
       "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/"
     },
     "published": true,
-    "imageAlt": "Parent helping a young child brush their teeth"
+    "imageAlt": "Parent helping a young child brush their teeth",
+    "question": "How much toothpaste should a child use?",
+    "answer": "NHS guidance recommends a smear of fluoride toothpaste for children under three and a pea-sized amount from three to six. Brush twice a day, including before bed. An adult should brush for younger children and supervise as they learn to do it themselves.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   },
   {
     "slug": "milk-teeth-permanent-teeth",
@@ -842,6 +936,10 @@
       "url": "https://www.mouthhealthy.org/all-topics-a-z/eruption-charts"
     },
     "published": true,
-    "imageAlt": "Illustration of childhood growth and the transition from milk to permanent teeth"
+    "imageAlt": "Illustration of childhood growth and the transition from milk to permanent teeth",
+    "question": "When do milk teeth and permanent teeth come in?",
+    "answer": "Milk teeth usually start to appear at around six months and are replaced by permanent teeth at different times through childhood. Eruption charts show typical ranges, not deadlines. Ask a dentist to check a permanent tooth that appears behind a milk tooth.",
+    "datePublished": "2026-11-21",
+    "dateModified": "2026-12-27"
   }
 ]

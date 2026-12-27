@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile,access} from 'node:fs/promises';
+import config from '../astro.config.mjs';
 const posts=JSON.parse(await readFile(new URL('../src/content/blogs.json',import.meta.url),'utf8'));
 test('published distinct guides resolve to static pages with metadata, artwork and approved publication status',async()=>{
  assert.ok(posts.every(p=>p.published),'All published articles are approved for publication');
@@ -14,7 +15,7 @@ test('published distinct guides resolve to static pages with metadata, artwork a
   const html=await readFile(`dist/blog/${p.slug}/index.html`,'utf8');
   assert.equal((html.match(/<h1\b/g)||[]).length,1);
   const canonical=html.match(/rel="canonical" href="([^"]+)"/)[1];
-  assert.equal(new URL(canonical).origin,'https://shakuntala-dental-clinic.vercel.app');
+  assert.equal(new URL(canonical).origin,new URL(config.site).origin);
   assert.ok(canonical.endsWith(`/blog/${p.slug}/`));
   assert.ok(html.includes(p.intro));
   assert.ok(html.includes(p.source.url.replaceAll('&','&amp;'))||html.includes(p.source.url));

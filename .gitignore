@@ -15,3 +15,7 @@ scripts/prepare-art.mjs
 public/images/preview-*.webp
 public/images/tooth-hero*.webp
 public/images/doctor-at-work.webp
+
+.vercel/
+output/
+tmp/

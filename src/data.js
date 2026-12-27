@@ -1,7 +1,10 @@
+const postalCode = '811202';
 export const clinic = {
   name: 'Shakuntala Dental Clinic', doctor: 'Dr. Rohan Bharti', phone: '+91 62010 49711',
-  address: 'Ground Floor, D.N. Road, Mogal Bazar, Madhopur, Munger, Purabsarai, Bihar 811202',
-  maps: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Shakuntala Dental Clinic, D.N. Road, Mogal Bazar, Munger, Bihar 811202'),
+  nameHindi: 'शकुंतला डेंटल क्लिनिक', doctorHindi: 'डॉ. रोहन भारती', postalCode,
+  address: `Ground Floor, D.N. Road, Mogal Bazar, Madhopur, Munger, Purabsarai, Bihar ${postalCode}`,
+  addressHindi: `ग्राउंड फ्लोर, डी.एन. रोड, मोगल बाज़ार, माधोपुर, पूरबसराय, मुंगेर, बिहार ${postalCode}`,
+  maps: 'https://www.google.com/maps/place/SHAKUNTALA+DENTAL+CLINIC+(+DR.ROHAN+BHARTI)/data=!4m2!3m1!1s0x0:0x9c55a0ab41964c07',
   whatsapp: 'https://wa.me/916201049711?text=' + encodeURIComponent('Hello Shakuntala Dental Clinic, I would like to enquire about a dental appointment. Please confirm availability.')
 };
 export const services = [

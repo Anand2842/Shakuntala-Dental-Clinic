@@ -1,2 +1,2 @@
 import { defineConfig } from 'astro/config';
-export default defineConfig({ site: 'https://shakuntala-dental-clinic.vercel.app', output: 'static' });
+export default defineConfig({ site: 'https://shakuntaladentalclinic.live', output: 'static' });

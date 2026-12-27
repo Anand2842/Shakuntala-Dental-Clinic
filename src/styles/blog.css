@@ -6,3 +6,5 @@
 .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 
 .blog-footer>.container.footer-bottom{display:flex;gap:15px;padding:20px 0;font-size:12px}.blog-footer .footer-credit a{display:inline;padding:0}
+.short-answer{background:#edf5fc;border:1px solid #c7d8e9;border-radius:12px;padding:24px 28px;margin-bottom:34px}.article-body .short-answer h2{font-size:23px;line-height:1.3;letter-spacing:-.02em;margin:0 0 12px}.article-body .short-answer p{margin:0}.article-body .short-answer p+p{margin-top:12px}.article-sidebar .button+.text-link,.article-sidebar .text-link+.button{margin-top:16px}
+.blog-page .eyebrow{color:#566a84}

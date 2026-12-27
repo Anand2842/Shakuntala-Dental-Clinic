@@ -38,7 +38,7 @@ npm run preview
 npm run check
 ```
 
-This builds the website, checks static assets/navigation/SEO output, and runs six tests covering booking validation/date boundaries and all twenty-four blog routes. Run the build before `npm test`, because blog tests inspect generated pages.
+This builds the website, checks static assets/navigation/SEO output, and runs tests covering booking validation/date boundaries, all blog and treatment routes, and search markup. Run the build before `npm test`, because blog tests inspect generated pages.
 
 GitHub Actions runs the same checks for pushes and pull requests to `main`.
 
@@ -47,7 +47,11 @@ GitHub Actions runs the same checks for pushes and pull requests to `main`.
 | Location | Purpose |
 |---|---|
 | `src/data.js` | Clinic contact details, service information and treatment steps |
-| `src/pages/index.astro` | Clinic homepage |
+| `src/pages/index.astro`, `src/pages/hi/` | Clinic homepage in English and Hindi |
+| `src/pages/dr-rohan-bharti.astro` | Doctor profile |
+| `src/content/treatments.js`, `src/content/treatment-answers.js` | Treatment pages and their question-and-answer content |
+| `src/content/faqs.js` | Homepage questions in English and Hindi |
+| `src/schema.js` | Clinic, doctor and FAQ structured data |
 | `src/content/blogs.json` | Twenty-four educational articles and review status |
 | `src/pages/blog/` | Article library and individual routes |
 | `src/scripts/booking.mjs` | WhatsApp message preparation and India-time date validation |
@@ -58,13 +62,13 @@ Original image masters, local reference material, private hosting configuration 
 
 ## Before public launch
 
-1. Configure the final public HTTPS domain in `astro.config.mjs`. The configured origin is https://shakuntala-dental-clinic.vercel.app; update it if the production domain changes. Upload `dist/` to a static host; the homepage assumes a root-domain deployment rather than a GitHub Pages project subpath.
+1. Configure the final public HTTPS domain in `astro.config.mjs`. The configured origin is https://shakuntaladentalclinic.live. To move to another domain, change this one value, rebuild, and redirect the old domain permanently. Upload `dist/` to a static host; the homepage assumes a root-domain deployment rather than a GitHub Pages project subpath.
 2. Confirm the address/postcode, map pin, hours, proposed services, credentials and all clinical content with the clinic. The current map links use an address search.
 3. The clinic owner approved publication of the article library. Publication status is tracked separately from clinical review attribution. They have `published: true`, are indexable, and are included in the sitemap.
 4. Verify the final domain in Search Console, submit its sitemap and link the website from the existing Google Business Profile.
 5. Check mobile photo framing, accessibility, loading performance and real-device phone/WhatsApp handoffs.
 
-The website has no live availability system, patient database, analytics tracker or automatic booking confirmation. The form prepares a message on the visitor's device; the visitor sends it in WhatsApp. Google Maps loads automatically on the homepage. Fonts are served by Google Fonts.
+The website has no live availability system, patient database, analytics tracker or automatic booking confirmation. The form prepares a message on the visitor's device; the visitor sends it in WhatsApp. Google Maps loads automatically on the homepage. Fonts are self-hosted.
 
 ## Image and content notes
 
