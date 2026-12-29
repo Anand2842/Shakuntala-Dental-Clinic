@@ -62,7 +62,7 @@ Original image masters, local reference material, private hosting configuration 
 
 ## Before public launch
 
-1. Configure the final public HTTPS domain in `astro.config.mjs`. The configured origin is https://shakuntaladentalclinic.live. To move to another domain, change this one value, rebuild, and redirect the old domain permanently. Upload `dist/` to a static host; the homepage assumes a root-domain deployment rather than a GitHub Pages project subpath.
+1. Configure the final public HTTPS domain in `astro.config.mjs`. The configured origin is https://www.shakuntaladentalclinic.in. To move to another domain, change this one value, rebuild, and redirect the old domain permanently. Upload `dist/` to a static host; the homepage assumes a root-domain deployment rather than a GitHub Pages project subpath.
 2. Confirm the address/postcode, map pin, hours, proposed services, credentials and all clinical content with the clinic. The current map links use an address search.
 3. The clinic owner approved publication of the article library. Publication status is tracked separately from clinical review attribution. They have `published: true`, are indexable, and are included in the sitemap.
 4. Verify the final domain in Search Console, submit its sitemap and link the website from the existing Google Business Profile.

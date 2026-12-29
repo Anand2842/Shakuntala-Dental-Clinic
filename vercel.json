@@ -3,8 +3,14 @@
   "redirects": [
     {
       "source": "/(.*)",
+      "has": [{ "type": "host", "value": "shakuntaladentalclinic.live" }],
+      "destination": "https://www.shakuntaladentalclinic.in/$1",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
       "has": [{ "type": "host", "value": "shakuntaladentalclinic.vercel.app" }],
-      "destination": "https://shakuntaladentalclinic.live/$1",
+      "destination": "https://www.shakuntaladentalclinic.in/$1",
       "permanent": true
     }
   ]

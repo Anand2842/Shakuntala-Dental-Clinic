@@ -1,2 +1,2 @@
 import { defineConfig } from 'astro/config';
-export default defineConfig({ site: 'https://shakuntaladentalclinic.live', output: 'static' });
+export default defineConfig({ site: 'https://www.shakuntaladentalclinic.in', output: 'static' });
